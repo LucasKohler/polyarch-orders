@@ -1,0 +1,19 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.9
+sqlalchemy[asyncio]>=2.0
+asyncpg>=0.29
+aiokafka>=0.11
+python-dotenv>=1.0
+
+# OpenTelemetry for distributed tracing (lab observability)
+opentelemetry-api>=1.25
+opentelemetry-sdk>=1.25
+opentelemetry-instrumentation-fastapi>=0.46b0
+opentelemetry-instrumentation-sqlalchemy>=0.46b0
+opentelemetry-exporter-otlp-proto-grpc>=1.25
+
+# For dev
+pytest
+pytest-asyncio
+httpx

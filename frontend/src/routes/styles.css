@@ -1,0 +1,28 @@
+:root {
+	--primary: #2563eb;
+}
+
+a {
+	color: var(--primary);
+}
+
+button {
+	background: #0f172a;
+	color: white;
+	border: none;
+	padding: 0.5rem 1rem;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 0.95rem;
+}
+
+button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+input {
+	padding: 0.5rem;
+	border: 1px solid #cbd5e1;
+	border-radius: 4px;
+}
